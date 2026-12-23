@@ -1,0 +1,49 @@
+create_template 'temp1' Math:easy:2 Physics:easy:3 Chemistry:easy:2
+create_template 'temp2' Math:medium:2 Chemistry:hard:1 Chemistry:medium:1 Physics:hard:1 Physics:easy:1
+generate_test 'test11' 'temp1'
+attend 'test11'
+3
+3
+2
+2
+3
+
+previous
+2
+2
+generate_test 'test12' 'temp2'
+report all
+report subject 'Math'
+attend 'test12'
+2
+1
+
+2
+2
+
+
+generate_test 'test21' 'temp1'
+auto_generate 't1'
+attend 't1'
+1
+1
+1
+1
+1
+1
+1
+
+1
+
+report subject 'Math'
+attend 'test21'
+1
+1
+1
+1
+1
+
+
+report all
+report subject 'Math'
+report test 't1'

@@ -1,0 +1,130 @@
+[Running] python -u "/Users/niaz/Documents/Term 7/Jabr/project jabr/ProjectLinearAlgebra.py"
+R shape: (9555, 7942)
+Example R[0, 0]: 10.0
+Number of non-zero entries: 854113
+Total entries: 75885810
+Sparsity of R: 0.9887447600546136
+New shape of R: (3000, 5000)
+R shape: (3000, 5000)
+P shape: (3000, 10)
+Q shape: (5000, 10)
+R_hat shape: (3000, 5000)
+Non-zero ratings: 248388
+Validation size: 24838
+R_train non-zero after split: 223550
+Example validation entry: (594, 691, 6.0)
+Epoch 1/20 - Train Loss: 14343174.18 - Val Loss: 1593562.24
+Epoch 2/20 - Train Loss: 13591335.71 - Val Loss: 1511704.57
+Epoch 3/20 - Train Loss: 7998150.55 - Val Loss: 897553.09
+Epoch 4/20 - Train Loss: 3946171.34 - Val Loss: 446191.06
+Epoch 5/20 - Train Loss: 2505767.09 - Val Loss: 285751.44
+Epoch 6/20 - Train Loss: 1823089.05 - Val Loss: 210091.86
+Epoch 7/20 - Train Loss: 1439529.95 - Val Loss: 167717.76
+Epoch 8/20 - Train Loss: 1197590.51 - Val Loss: 141007.22
+Epoch 9/20 - Train Loss: 1032645.55 - Val Loss: 122781.28
+Epoch 10/20 - Train Loss: 913802.18 - Val Loss: 109622.15
+Epoch 11/20 - Train Loss: 824561.50 - Val Loss: 99711.69
+Epoch 12/20 - Train Loss: 755368.70 - Val Loss: 92001.25
+Epoch 13/20 - Train Loss: 700333.82 - Val Loss: 85846.58
+Epoch 14/20 - Train Loss: 655639.82 - Val Loss: 80831.02
+Epoch 15/20 - Train Loss: 618709.97 - Val Loss: 76673.42
+Epoch 16/20 - Train Loss: 587745.25 - Val Loss: 73177.28
+Epoch 17/20 - Train Loss: 561453.83 - Val Loss: 70201.15
+Epoch 18/20 - Train Loss: 538885.72 - Val Loss: 67640.73
+Epoch 19/20 - Train Loss: 519327.97 - Val Loss: 65417.43
+Epoch 20/20 - Train Loss: 502235.86 - Val Loss: 63471.00
+mu: 7.873276671885484
+[BMF] Epoch 1/20 - Train Loss: 476269.00 - Val Loss: 53159.96
+[BMF] Epoch 2/20 - Train Loss: 449087.72 - Val Loss: 50234.61
+[BMF] Epoch 3/20 - Train Loss: 429581.57 - Val Loss: 48138.75
+[BMF] Epoch 4/20 - Train Loss: 414766.94 - Val Loss: 46550.39
+[BMF] Epoch 5/20 - Train Loss: 403062.56 - Val Loss: 45298.15
+[BMF] Epoch 6/20 - Train Loss: 393542.16 - Val Loss: 44281.52
+[BMF] Epoch 7/20 - Train Loss: 385621.90 - Val Loss: 43437.17
+[BMF] Epoch 8/20 - Train Loss: 378913.18 - Val Loss: 42722.98
+[BMF] Epoch 9/20 - Train Loss: 373146.32 - Val Loss: 42109.82
+[BMF] Epoch 10/20 - Train Loss: 368127.82 - Val Loss: 41576.80
+[BMF] Epoch 11/20 - Train Loss: 363714.96 - Val Loss: 41108.58
+[BMF] Epoch 12/20 - Train Loss: 359800.04 - Val Loss: 40693.59
+[BMF] Epoch 13/20 - Train Loss: 356300.11 - Val Loss: 40322.95
+[BMF] Epoch 14/20 - Train Loss: 353150.19 - Val Loss: 39989.73
+[BMF] Epoch 15/20 - Train Loss: 350298.56 - Val Loss: 39688.42
+[BMF] Epoch 16/20 - Train Loss: 347703.54 - Val Loss: 39414.56
+[BMF] Epoch 17/20 - Train Loss: 345331.06 - Val Loss: 39164.56
+[BMF] Epoch 18/20 - Train Loss: 343153.03 - Val Loss: 38935.41
+[BMF] Epoch 19/20 - Train Loss: 341146.02 - Val Loss: 38724.63
+[BMF] Epoch 20/20 - Train Loss: 339290.32 - Val Loss: 38530.13
+1. Steins;Gate
+   Genre: Sci-Fi, Thriller
+   Predicted Rating: 9.525
+
+2. Fullmetal Alchemist: Brotherhood
+   Genre: Action, Adventure, Drama, Fantasy, Magic, Military, Shounen
+   Predicted Rating: 9.471
+
+3. Hunter x Hunter (2011)
+   Genre: Action, Adventure, Shounen, Super Power
+   Predicted Rating: 9.448
+
+4. Clannad: After Story
+   Genre: Drama, Fantasy, Romance, Slice of Life, Supernatural
+   Predicted Rating: 9.296
+
+5. Code Geass: Hangyaku no Lelouch R2
+   Genre: Action, Drama, Mecha, Military, Sci-Fi, Super Power
+   Predicted Rating: 9.262
+
+6. Gintama
+   Genre: Action, Comedy, Historical, Parody, Samurai, Sci-Fi, Shounen
+   Predicted Rating: 9.152
+
+Original P shape: (3000, 10)
+Reduced P shape: (3000, 3)
+Original Q shape: (5000, 10)
+Reduced Q shape: (5000, 3)
+Validation Loss before PCA: 38530.12719379823
+Validation Loss after PCA: 38530.14019976204
+Top 5 similar users (Cosine):
+user_id: 2206  similarity: 0.9897
+user_id: 449  similarity: 0.9765
+user_id: 2052  similarity: 0.9741
+user_id: 360  similarity: 0.9716
+user_id: 248  similarity: 0.9690
+
+Top 5 similar users (Euclidean):
+user_id: 2206  distance: 0.0004
+user_id: 449  distance: 0.0005
+user_id: 360  distance: 0.0005
+user_id: 231  distance: 0.0006
+user_id: 1120  distance: 0.0006
+
+Top 5 similar movies (Cosine):
+movie_id: 14513  similarity: 0.9861
+movie_id: 10271  similarity: 0.9818
+movie_id: 30895  similarity: 0.9802
+movie_id: 13125  similarity: 0.9799
+movie_id: 13377  similarity: 0.9798
+
+Top 5 similar movies (Euclidean):
+movie_id: 14513  distance: 0.0008
+movie_id: 28223  distance: 0.0009
+movie_id: 9253  distance: 0.0009
+movie_id: 12355  distance: 0.0009
+movie_id: 199  distance: 0.0009
+
+Cosine Similar Movies (with name and genre):
+Magi: The Labyrinth of Magic | Genre: Action, Adventure, Fantasy, Magic, Shounen | Cosine: 0.9861
+Gyakkyou Burai Kaiji: Hakairoku-hen | Genre: Game, Psychological, Seinen, Thriller | Cosine: 0.9818
+HaruChika: Haruta to Chika wa Seishun suru | Genre: Mystery, Romance, School, Slice of Life | Cosine: 0.9802
+Shinsekai yori | Genre: Drama, Horror, Mystery, Sci-Fi, Supernatural | Cosine: 0.9799
+Recorder to Randoseru Re♪ | Genre: Comedy, School, Seinen, Slice of Life | Cosine: 0.9798
+
+Euclidean Similar Movies (with name and genre):
+Magi: The Labyrinth of Magic | Genre: Action, Adventure, Fantasy, Magic, Shounen | Distance: 0.0008
+Death Parade | Genre: Drama, Game, Mystery, Psychological, Thriller | Distance: 0.0009
+Steins;Gate | Genre: Sci-Fi, Thriller | Distance: 0.0009
+Ookami Kodomo no Ame to Yuki | Genre: Fantasy, Slice of Life | Distance: 0.0009
+Sen to Chihiro no Kamikakushi | Genre: Adventure, Drama, Supernatural | Distance: 0.0009
+
+[Done] exited with code=0 in 375.378 seconds
+

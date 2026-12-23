@@ -1,0 +1,35 @@
+OK
+OK
+OK
+OK
+OK
+OK
+Bad Request
+Bad Request
+Bad Request
+OK
+OK
+Bad Request
+1: "Hello" - 1404/04/04 - 12 - 13
+Not Found
+OK
+Empty
+Not Found
+join_event "Hello" on 1404/04/04 from 12 to 13 hosted by "erfan": "World"
+OK
+OK
+join_event "Hello" on 1404/04/04 from 12 to 13 hosted by "erfan": "World"
+OK
+Empty
+Not Found
+Empty
+join_event "Hello" on 1404/04/04 from 12 to 13 hosted by "erfan": "World"
+periodic_event "pEvent" on 1404/11/10 from 16 for 2 hours Daily: "+++__+++"
+periodic_event "pEvent" on 1404/11/11 from 16 for 2 hours Daily: "+++__+++"
+periodic_event "pEvent" on 1404/11/12 from 16 for 2 hours Daily: "+++__+++"
+periodic_event "pEvent" on 1404/11/13 from 16 for 2 hours Daily: "+++__+++"
+periodic_event "pEvent" on 1404/11/14 from 16 for 2 hours Daily: "+++__+++"
+OK
+OK
+Empty
+OK

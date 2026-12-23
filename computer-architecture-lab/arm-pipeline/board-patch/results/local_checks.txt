@@ -1,0 +1,8 @@
+PASS: optimized ALU, 4000 result/flag corner and random vectors.
+PASS: ALU synth_xilinx xc7 and check -assert using Yosys.
+PASS: 50 MHz -> 25 MHz divider period, functional branch and BUFG interface branch.
+Clock check used interface placeholders for ARM and debouncer; real VHDL not simulated.
+PASS: Tcl/XDC command completeness (not execution under Vivado).
+Not run: full CPU regression, Vivado 2018.3, actual vendor IP, routed timing, final DRC and bitstream.
+Pins sourced from supplied lab pin_assignment.xdc: clk U18, key1 G14, LVCMOS33.
+Button active level is not specified in the supplied XDC; KEY_ACTIVE_LOW is configurable.

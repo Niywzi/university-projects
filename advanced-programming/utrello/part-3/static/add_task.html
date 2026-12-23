@@ -1,0 +1,43 @@
+<!-- static/add_task.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Task</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef;
+      padding: 50px;
+      text-align: center;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      font-size: 16px;
+      width: 300px;
+    }
+    .form-container {
+      display: inline-block;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #aaa;
+    }
+  </style>
+</head>
+<body>
+  <h1>Add a New Task</h1>
+  <div class="form-container">
+    <form method="POST" action="/add-task">
+      <input type="text" name="date" placeholder="Date (YYYY/MM/DD)" required><br>
+      <input type="text" name="time" placeholder="Time (HH - 0 to 23)" required><br>
+      <input type="text" name="title" placeholder="Task Title" required><br>
+      <input type="text" name="description" placeholder="Task Description (optional)"><br>
+      <button type="submit">Add Task</button>
+    </form>
+  </div>
+  <br>
+  <a href="/" style="text-decoration:none;">← Back to Home</a>
+</body>
+</html>

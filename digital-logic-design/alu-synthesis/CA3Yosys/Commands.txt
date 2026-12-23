@@ -1,0 +1,13 @@
+# read design 
+read_verilog -sv Q1.sv
+
+# generic synthesis
+synth -top ALUniaz
+
+# mapping to mycells.lib
+dfflibmap -liberty mycells.lib
+abc -liberty mycells.lib
+clean
+
+# write synthesized design
+write_verilog yosysq1.sv

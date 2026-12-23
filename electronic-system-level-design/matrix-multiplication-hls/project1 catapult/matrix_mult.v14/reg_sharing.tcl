@@ -1,0 +1,10 @@
+directive set /matrix_mult/matrix_mult:core/core/loop2:acc#38.cse.sva REGISTER_NAME loop2.reg
+directive set /matrix_mult/matrix_mult:core/core/loop2:j#1.sva REGISTER_NAME loop2.reg
+directive set /matrix_mult/matrix_mult:core/core/loop2:acc#61.itm REGISTER_NAME loop2.reg#1
+directive set /matrix_mult/matrix_mult:core/core/loop2:acc#65.itm REGISTER_NAME loop2.reg#1
+directive set /matrix_mult/matrix_mult:core/core/loop2:mul#20.itm REGISTER_NAME loop2.reg#1
+directive set /matrix_mult/matrix_mult:core/core/loop2:acc#64.itm REGISTER_NAME loop2.reg#2
+directive set /matrix_mult/matrix_mult:core/core/loop2:mul#14.itm REGISTER_NAME loop2.reg#2
+directive set /matrix_mult/matrix_mult:core/core/loop2:mul#26.itm REGISTER_NAME loop2.reg#2
+directive set /matrix_mult/matrix_mult:core/core/loop2:slc(input_matrix1:rsc:REGISTER_FILE.data_out)#5.itm REGISTER_NAME loop2:slc(input_matrix1:rsc:REGISTER_FILE.reg
+directive set /matrix_mult/matrix_mult:core/core/loop2:slc(input_matrix1:rsc:REGISTER_FILE.data_out)#8.itm REGISTER_NAME loop2:slc(input_matrix1:rsc:REGISTER_FILE.reg

@@ -1,0 +1,17 @@
+clc;
+clear;
+close all;
+a=0.05; b=0.8;
+A = [-10*a/b -b; 10*a/b 0];
+B = [10; 0];
+C = [10*a/b 0];
+D = 0;
+tspan = 0 : 0.01 : 100;
+sys = ss(A, B, C, D);
+[y,x,t] = step(sys,tspan);
+plot(x,t);
+xlabel('Time(s)');
+ylabel('Infected(n)');
+title('Step Response');
+legend('x_1','x_2');
+grid on;

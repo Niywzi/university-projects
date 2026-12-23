@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Login | UTrello</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+      body {
+          background: linear-gradient(135deg, #e0eafc, #cfdef3 100%);
+          font-family: 'Segoe UI', Arial, sans-serif;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          min-height: 100vh;
+          margin: 0;
+      }
+      .login-container {
+          background: #fff;
+          padding: 2.5rem 2rem 2rem 2rem;
+          border-radius: 18px;
+          box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+          max-width: 350px;
+          width: 100%;
+          margin-top: 40px;
+      }
+      h1 {
+          color: #4CAF50;
+          margin-bottom: 1.5rem;
+          font-size: 2rem;
+          letter-spacing: 1px;
+      }
+      form {
+          display: flex;
+          flex-direction: column;
+      }
+      label {
+          margin-bottom: 0.5rem;
+          color: #333;
+          font-weight: 500;
+      }
+      input[type="text"],
+      input[type="password"] {
+          padding: 0.7rem;
+          margin-bottom: 1.2rem;
+          border: 1px solid #bdbdbd;
+          border-radius: 6px;
+          font-size: 1rem;
+          transition: border 0.2s;
+      }
+      input[type="text"]:focus,
+      input[type="password"]:focus {
+          border: 1.5px solid #4CAF50;
+          outline: none;
+      }
+      .button {
+          background: linear-gradient(90deg, #4CAF50 60%, #45a049 100%);
+          color: #fff;
+          border: none;
+          border-radius: 6px;
+          padding: 0.8rem;
+          font-size: 1.1rem;
+          font-weight: 600;
+          cursor: pointer;
+          transition: background 0.2s, transform 0.1s;
+          margin-top: 0.5rem;
+      }
+      .button:hover {
+          background: linear-gradient(90deg, #45a049 60%, #388e3c 100%);
+          transform: translateY(-2px) scale(1.03);
+      }
+      .toggle-password {
+          position: absolute;
+          right: 18px;
+          top: 50%;
+          transform: translateY(-50%);
+          cursor: pointer;
+          color: #888;
+          font-size: 1.1rem;
+      }
+      .input-group {
+          position: relative;
+      }
+      .links {
+          margin-top: 1.2rem;
+          text-align: center;
+      }
+      .links a {
+          color: #4CAF50;
+          text-decoration: none;
+          margin: 0 0.5rem;
+          font-weight: 500;
+          transition: color 0.2s;
+      }
+      .links a:hover {
+          color: #388e3c;
+      }
+  </style>
+  <script>
+      function togglePassword() {
+          const pwd = document.getElementById('password');
+          const icon = document.getElementById('togglePwd');
+          if (pwd.type === 'password') {
+              pwd.type = 'text';
+              icon.textContent = '🙈';
+          } else {
+              pwd.type = 'password';
+              icon.textContent = '👁️';
+          }
+      }
+  </script>
+</head>
+
+<body>
+    <div class="login-container">
+        <h1>Login</h1>
+        <form method="post" action="/login">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required autocomplete="username">
+
+            <label for="password">Password</label>
+            <div class="input-group">
+                <input type="password" id="password" name="password" required autocomplete="current-password">
+                <span class="toggle-password" id="togglePwd" onclick="togglePassword()">👁️</span>
+            </div>
+
+            <button class="button" type="submit">Login</button>
+        </form>
+        <div class="links">
+            <a href="/signup">Don't have an account? Sign Up</a>
+            <a href="/">Home</a>
+        </div>
+    </div>
+</body>
+
+</html>

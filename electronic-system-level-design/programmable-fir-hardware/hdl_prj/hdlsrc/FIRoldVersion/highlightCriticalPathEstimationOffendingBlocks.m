@@ -1,0 +1,18 @@
+open_system('FIRoldVersion');
+open_system('gm_FIRoldVersion');
+cs.HiliteType = 'user2';
+cs.ForegroundColor = 'black';
+cs.BackgroundColor = 'gray';
+set_param(0, 'HiliteAncestorsData', cs);
+hilite_system('gm_FIRoldVersion/Programmable FIR via Registers/coeffs_registers', 'user2');
+annotate_port('gm_FIRoldVersion/Programmable FIR via Registers/coeffs_registers', 1, 1, 'Block not characterized');
+hilite_system('FIRoldVersion/Programmable FIR via Registers/coeffs_registers', 'user2');
+annotate_port('FIRoldVersion/Programmable FIR via Registers/coeffs_registers', 1, 1, 'Block not characterized');
+cs.HiliteType = 'user2';
+cs.ForegroundColor = 'black';
+cs.BackgroundColor = 'gray';
+set_param(0, 'HiliteAncestorsData', cs);
+hilite_system('gm_FIRoldVersion/Programmable FIR via Registers/coeffs_registers/coeffs_assignment', 'user2');
+annotate_port('gm_FIRoldVersion/Programmable FIR via Registers/coeffs_registers/coeffs_assignment', 1, 1, 'Block not characterized');
+hilite_system('FIRoldVersion/Programmable FIR via Registers/coeffs_registers/coeffs_assignment', 'user2');
+annotate_port('FIRoldVersion/Programmable FIR via Registers/coeffs_registers/coeffs_assignment', 1, 1, 'Block not characterized');

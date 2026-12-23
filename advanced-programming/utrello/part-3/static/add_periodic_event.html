@@ -1,0 +1,134 @@
+<!-- static/add_periodic_event.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Periodic Event</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef;
+      padding: 50px;
+      text-align: center;
+    }
+    input, select, button {
+      padding: 10px;
+      margin: 10px;
+      font-size: 16px;
+      width: 300px;
+    }
+    .form-container {
+      display: inline-block;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #aaa;
+    }
+    .day-options {
+      margin-top: 10px;
+    }
+    .checkbox-group {
+      text-align: left;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <h1>Add a Periodic Event</h1>
+  <div class="form-container">
+    <form method="POST" action="/add-periodic-event" onsubmit="return validateForm()">
+      <input type="text" name="start_date" placeholder="Start Date (YYYY/MM/DD)" required pattern="\d{4}/\d{2}/\d{2}"><br>
+      <input type="text" name="end_date" placeholder="End Date (YYYY/MM/DD)" required pattern="\d{4}/\d{2}/\d{2}"><br>
+
+      <select name="type" id="type" required onchange="showDayOptions()">
+        <option value="">-- Select Type --</option>
+        <option value="Daily">Daily</option>
+        <option value="Weekly">Weekly</option>
+        <option value="Monthly">Monthly</option>
+      </select><br>
+
+      <div id="day-options" class="day-options"></div>
+
+      <input type="number" name="start_time" placeholder="Start Time (0-23)" required min="0" max="23"><br>
+      <input type="number" name="duration" placeholder="Duration (hours)" required min="1"><br>
+      <input type="text" name="title" placeholder="Event Title" required><br>
+      <input type="text" name="description" placeholder="Event Description" required><br>
+      <button type="submit">Add Periodic Event</button>
+    </form>
+  </div>
+  <br>
+  <a href="/" style="text-decoration:none;">← Back to Home</a>
+
+  <script>
+    function showDayOptions() {
+      const container = document.getElementById("day-options");
+      const type = document.getElementById("type").value;
+      container.innerHTML = "";
+
+      if (type === "Weekly") {
+        const days = ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+        const group = document.createElement("div");
+        group.className = "checkbox-group";
+        days.forEach(day => {
+          const checkbox = document.createElement("input");
+          checkbox.type = "checkbox";
+          checkbox.name = "weekdays";
+          checkbox.value = day;
+
+          const label = document.createElement("label");
+          label.style.marginRight = "10px";
+          label.appendChild(checkbox);
+          label.append(" " + day);
+
+          group.appendChild(label);
+          group.appendChild(document.createElement("br"));
+        });
+        container.appendChild(group);
+      }
+      else if (type === "Monthly") {
+        const select = document.createElement("select");
+        select.name = "month_day";
+        for (let i = 1; i <= 30; i++) {
+          const option = document.createElement("option");
+          option.value = i;
+          option.textContent = i;
+          select.appendChild(option);
+        }
+        container.appendChild(select);
+      }
+    }
+
+    function validateForm() {
+      const dateRegex = /^\d{4}\/\d{2}\/\d{2}$/;
+      const startDate = document.querySelector('input[name="start_date"]').value;
+      const endDate = document.querySelector('input[name="end_date"]').value;
+      if (!dateRegex.test(startDate) || !dateRegex.test(endDate)) {
+        alert("Dates must be in format YYYY/MM/DD");
+        return false;
+      }
+
+      const startTime = parseInt(document.querySelector('input[name="start_time"]').value);
+      if (isNaN(startTime) || startTime < 0 || startTime > 23) {
+        alert("Start time must be between 0 and 23");
+        return false;
+      }
+
+      const type = document.getElementById("type").value;
+      if (!["Daily", "Weekly", "Monthly"].includes(type)) {
+        alert("Invalid type selected.");
+        return false;
+      }
+
+      if (type === "Weekly") {
+        const checked = document.querySelectorAll('input[name="weekdays"]:checked');
+        if (checked.length === 0) {
+          alert("Please select at least one weekday.");
+          return false;
+        }
+      }
+
+      return true;
+    }
+  </script>
+</body>
+</html>

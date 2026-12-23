@@ -1,0 +1,16 @@
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#1.sg1.lpi#1 REGISTER_NAME reg#1
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#1.sg1.lpi#2 REGISTER_NAME reg#1
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#2.lpi#1 REGISTER_NAME reg#1
+directive set /matrix_mult/matrix_mult:core/core/io_read(output:rsc.d).sdt.sg1.lpi#2.dfm REGISTER_NAME reg#1
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#1.sg2.lpi#1 REGISTER_NAME reg#2
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#1.sg2.lpi#2 REGISTER_NAME reg#2
+directive set /matrix_mult/matrix_mult:core/core/io_read(output:rsc.d).sdt.sg2.lpi#2.dfm REGISTER_NAME reg#2
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#1.sg3.lpi#1 REGISTER_NAME reg#3
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#1.sg3.lpi#2 REGISTER_NAME reg#3
+directive set /matrix_mult/matrix_mult:core/core/io_read(output:rsc.d).sdt.sg3.lpi#2.dfm REGISTER_NAME reg#3
+directive set /matrix_mult/matrix_mult:core/core/io_read(output:rsc.d).sdt#2.lpi#2.dfm REGISTER_NAME reg#4
+directive set /matrix_mult/matrix_mult:core/core/output:rsc.d#2.lpi#2 REGISTER_NAME reg#4
+directive set /matrix_mult/matrix_mult:core/core/loop2:j#1.sva#1.sg1 REGISTER_NAME loop2:j#1.reg
+directive set /matrix_mult/matrix_mult:core/core/loop2:j#1.sva#2 REGISTER_NAME loop2:j#1.reg
+directive set /matrix_mult/matrix_mult:core/core/loop2:partial_out.sva REGISTER_NAME loop2:partial_out.reg
+directive set /matrix_mult/matrix_mult:core/core/loop2:partial_out.sva#1 REGISTER_NAME loop2:partial_out.reg

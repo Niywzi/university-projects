@@ -1,0 +1,57 @@
+[
+  {
+    "label": "benchmark",
+    "cycles_off": 291,
+    "cycles_on": 199,
+    "stalls_off": 109,
+    "stalls_on": 17,
+    "mem_hits": 37,
+    "wb_hits": 310,
+    "priority_hits": 0,
+    "load_stalls": 17
+  },
+  {
+    "label": "priority_store_load",
+    "cycles_off": 23,
+    "cycles_on": 12,
+    "stalls_off": 12,
+    "stalls_on": 1,
+    "mem_hits": 5,
+    "wb_hits": 2,
+    "priority_hits": 1,
+    "load_stalls": 1
+  },
+  {
+    "label": "no_false_immediate_load_stall",
+    "cycles_off": 12,
+    "cycles_on": 8,
+    "stalls_off": 4,
+    "stalls_on": 0,
+    "mem_hits": 2,
+    "wb_hits": 1,
+    "priority_hits": 0,
+    "load_stalls": 0
+  },
+  {
+    "label": "r0_forwarding",
+    "cycles_off": 10,
+    "cycles_on": 6,
+    "stalls_off": 4,
+    "stalls_on": 0,
+    "mem_hits": 2,
+    "wb_hits": 1,
+    "priority_hits": 0,
+    "load_stalls": 0
+  },
+  {
+    "label": "cmp_does_not_forward",
+    "cycles_off": 8,
+    "cycles_on": 6,
+    "stalls_off": 2,
+    "stalls_on": 0,
+    "mem_hits": 1,
+    "wb_hits": 331,
+    "priority_hits": 0,
+    "load_stalls": 0
+  }
+]

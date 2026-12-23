@@ -1,0 +1,11 @@
+Standalone final_arm verification:
+PASS Icarus simple TB_ARM completed at 40200 ns.
+PASS full benchmark: R0..R11 and RAM[1024..1027] match expected values.
+PASS stall freeze, bubble injection, branch target/flush and negedge writeback.
+PASS hardware interface elaboration: 55 ILA probes, ROM/RAM/VHDL/BUFG interface placeholders; no warnings.
+PASS Yosys proc/check -assert full top with declared interface blackboxes.
+PASS 50->25 MHz divider, both reset polarities, reset assert/release (interface placeholders).
+PASS board-wrapper benchmark using a temporary behavioral equivalent of the provided debouncer.
+PASS Tcl/XDC command completeness; not run under Vivado.
+Optimized ALU is byte-identical to the patch version that passed 4000 result/flag tests and Yosys synthesis.
+Not run: actual VHDL simulation, real Xilinx IP simulation, Vivado 2018.3 project creation, routed timing, final DRC and bitstream generation.

@@ -1,0 +1,15 @@
+Based on the latest final_arm sources; original final_arm was not modified.
+Delivered testbench: only tb/TB_ARM.v, clk/rst stimulus plus mode parameter.
+PASS simple delivered simulation in modes 0 and 1.
+PASS full benchmark in both modes: R0..R11 and RAM[1024..1027] match expected values.
+RTL measurements (to first resolved B #-1):
+  Forwarding OFF: 291 cycles, 109 stalls.
+  Forwarding ON:  199 cycles, 17 stalls (EXE load dependencies only).
+PASS MEM priority, WB bypass, forwarded STR data, single-cycle load-use bubble.
+PASS immediate src2 false-dependency exclusion, writable R0 bypass, CMP not forwarding.
+PASS 5000 randomized selector and hazard combinations.
+PASS VIO-controlled two-run board-wrapper logical benchmark without recompilation (behavioral interface models).
+PASS 63-probe hardware interface elaboration, no warnings; full-top Yosys proc/check -assert with blackboxes.
+PASS Tcl/XDC completeness and create_project script dry-run with command mocks (not actual Vivado).
+Not run: actual Vivado/XSim, actual VHDL and vendor IP simulation, route/timing, bitstream, real two-window ILA capture.
+Temporary verification testbenches are not included in the delivered project.
