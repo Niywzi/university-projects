@@ -6,4 +6,4 @@ Drew and implemented a controller/datapath design that produces a quotient and r
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

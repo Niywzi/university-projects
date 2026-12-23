@@ -6,4 +6,4 @@ Wrote STM32 firmware and built Proteus simulations for bidirectional PWM control
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

@@ -6,4 +6,4 @@ Used PLC ladder logic to scale a temperature input, drive a variable-frequency d
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

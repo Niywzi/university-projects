@@ -7,4 +7,4 @@ Analyzed PC817 current transfer ratio and selected component values for a 3.3 V 
 ## Reports and assignment files
 
 - [Assignment (original Persian)](reports/assignment-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

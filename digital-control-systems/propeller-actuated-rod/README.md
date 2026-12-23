@@ -8,4 +8,4 @@ Modeled a pivoted rod driven by a Maxon DC motor and propeller. Linearized the n
 
 - [Assignment (original Persian)](reports/assignment-fa.pdf)
 - [Reference](reports/reference.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

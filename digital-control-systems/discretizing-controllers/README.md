@@ -7,4 +7,4 @@ Worked through lead and PI compensation examples using methods such as bilinear 
 ## Reports and assignment files
 
 - [Assignment (original Persian)](reports/assignment-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report (Persian original)](reports/report-fa.pdf) — English translation pending

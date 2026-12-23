@@ -6,5 +6,5 @@ Built a Factory I/O warehouse simulation controlled by Siemens PLC ladder logic 
 
 ## Reports and assignment files
 
-- [Presentation (original Persian)](reports/presentation-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- Presentation — [Persian original](reports/presentation-fa.pdf) · [English draft](reports/presentation-en.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

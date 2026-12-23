@@ -6,4 +6,4 @@ Compared linear and nonlinear responses, computed and simulated step responses f
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

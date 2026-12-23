@@ -7,4 +7,4 @@ Derived pulse transfer functions and input–output relationships for sampled sy
 ## Reports and assignment files
 
 - [Assignment (original Persian)](reports/assignment-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report (Persian original)](reports/report-fa.pdf) — English translation pending

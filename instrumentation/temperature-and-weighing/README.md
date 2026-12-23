@@ -6,4 +6,4 @@ Fitted and identified three temperature-sensor datasets, modeled sensor readout,
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

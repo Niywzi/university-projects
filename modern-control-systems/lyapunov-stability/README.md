@@ -7,4 +7,4 @@ Applied linearization and Lyapunov methods to stability problems and used MATLAB
 ## Reports and assignment files
 
 - [Assignment (original Persian)](reports/assignment-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report (Persian original)](reports/report-fa.pdf) — English translation pending

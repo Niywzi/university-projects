@@ -6,4 +6,4 @@ Found an equilibrium and linearized a nonlinear infection model. Compared time r
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

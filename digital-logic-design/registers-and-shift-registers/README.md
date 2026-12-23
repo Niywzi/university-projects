@@ -6,4 +6,4 @@ Built a resettable, enabled four-bit register and a multistage shift register. U
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report](reports/report.pdf)

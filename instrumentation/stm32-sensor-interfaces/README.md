@@ -6,4 +6,4 @@ Implemented or simulated methane detection, temperature/humidity control, light 
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

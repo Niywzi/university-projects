@@ -6,4 +6,4 @@ Used MATLAB and Simulink to study stability and how changing pole and zero locat
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

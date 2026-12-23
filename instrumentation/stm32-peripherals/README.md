@@ -6,4 +6,4 @@ Configured GPIO, interrupts, timers, PWM, and ADC. The report and Proteus setups
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

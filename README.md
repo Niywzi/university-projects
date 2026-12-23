@@ -1,6 +1,8 @@
 # University Projects
 
-A collection of engineering coursework and independent Python projects. Each project folder has a short description and its original date or an estimate from the surviving files.
+A collection of engineering coursework and independent Python projects. Each project folder has a short description and a date recorded in the coursework or an estimate from the surviving files.
+
+English report drafts follow the original layout. Some equations and notes remain inside scanned images. Each project links to its available reports.
 
 ## University coursework
 

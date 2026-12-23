@@ -10,6 +10,6 @@ Used Python/NumPy/SciPy and handwritten calculations for three problems.
 
 ## Reports and assignment files
 
-- [Question 1 (original Persian)](reports/question-1-fa.pdf)
-- [Question 2 (original Persian)](reports/question-2-fa.pdf)
-- [Question 3 (original Persian)](reports/question-3-fa.pdf)
+- Question 1 — [Persian original](reports/question-1-fa.pdf) · [English](reports/question-1-en.pdf)
+- Question 2 — [Persian original](reports/question-2-fa.pdf) · [English](reports/question-2-en.pdf)
+- Question 3 — [Persian original](reports/question-3-fa.pdf) · [English](reports/question-3-en.pdf)

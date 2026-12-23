@@ -6,4 +6,4 @@ Implemented NOR-based and multiplexer-based adders, calculated worst-case propag
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report](reports/report.pdf)

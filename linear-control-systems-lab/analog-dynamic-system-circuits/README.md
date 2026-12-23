@@ -6,6 +6,6 @@ Planned op-amp circuit models in the prelab, built and measured circuits in the 
 
 ## Reports and assignment files
 
-- [Prelab report (original Persian)](reports/prelab-report-fa.docx)
-- [Prelab report (original Persian)](reports/prelab-report-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
+- Prelab report — [Persian original](reports/prelab-report-fa.docx) · [English draft](reports/prelab-report-en.docx)
+- Prelab report — [Persian original](reports/prelab-report-fa.pdf) · [English draft](reports/prelab-report-en.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

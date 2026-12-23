@@ -6,5 +6,5 @@ Studied numeric precision and range in Simulink, investigated overflow and under
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.docx)
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.docx) · [English draft](reports/report-en.docx)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

@@ -6,4 +6,4 @@ A two-person submission for a simulated conveyor and gantry. The recovered pages
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report (Persian original)](reports/report-fa.pdf) — English translation pending

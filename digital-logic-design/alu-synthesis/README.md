@@ -6,4 +6,4 @@ Implemented two SystemVerilog architectures for a signed ALU with arithmetic and
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- [Report](reports/report.pdf)

@@ -6,4 +6,4 @@ Wrote two small MATLAB scripts using matrix input, reshaping, conditional operat
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

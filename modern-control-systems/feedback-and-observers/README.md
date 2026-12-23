@@ -7,5 +7,5 @@ Worked through pole-placement and observer problems and tested closed-loop desig
 ## Reports and assignment files
 
 - [Assignment (original Persian)](reports/assignment-fa.pdf)
-- [Report (original Persian)](reports/report-fa.pdf)
-- [Simulation report (original Persian)](reports/simulation-report-fa.pdf)
+- [Report (Persian original)](reports/report-fa.pdf) — English translation pending
+- Simulation report — [Persian original](reports/simulation-report-fa.pdf) · [English draft](reports/simulation-report-en.pdf)

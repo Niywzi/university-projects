@@ -6,4 +6,4 @@ Implemented an eight-operation, configurable-width ALU in Scala/Chisel, configur
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.docx)
+- Report — [Persian original](reports/report-fa.docx) · [English draft](reports/report-en.docx)

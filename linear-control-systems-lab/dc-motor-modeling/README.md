@@ -6,4 +6,4 @@ Derived the electrical and mechanical equations, then compared block-diagram, nu
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

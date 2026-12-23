@@ -6,4 +6,4 @@ Built a sparse user–anime ratings representation and trained ordinary and bias
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

@@ -6,4 +6,4 @@ Analyzed pressure-sensor calibration, bias, zero and sensitivity drift, and stat
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

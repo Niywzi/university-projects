@@ -6,4 +6,4 @@ Derived transfer functions by hand and checked interconnected feedback systems u
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)

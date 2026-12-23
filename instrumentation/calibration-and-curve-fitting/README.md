@@ -6,4 +6,4 @@ Fitted calibration data with MATLAB, compared model complexity and fit, and anal
 
 ## Reports and assignment files
 
-- [Report (original Persian)](reports/report-fa.pdf)
+- Report — [Persian original](reports/report-fa.pdf) · [English draft](reports/report-en.pdf)
