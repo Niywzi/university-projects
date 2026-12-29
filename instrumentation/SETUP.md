@@ -27,6 +27,6 @@ The individual projects contain the supplied application source, configuration, 
 - [Analog motor control](analog-motor-control/) needs the distinct motor firmware (`HW3 Q2 STM.hex`) and original application C source. The archive has the same binary as the elevator directory.
 - The original editable application source is unavailable for [elevator display](elevator-display/), [countdown alarm](countdown-alarm/), [analog sensor display](voltage-decoder/), [Pt100](pt100/), [thermocouple](thermocouple/), [NTC thermometer](ntc-thermometer/), [LM75](lm75/), and [weighing scale](weighing-scale/). Their original compiled firmware and configuration files are included.
 - All available input datasets were recovered. Numerical checks were made against the supplied data. Firmware checksums and Proteus archive integrity were checked. Full MATLAB, STM32 compilation and Proteus execution remain to be verified on a machine with the required software.
-- English report drafts are accompanied by the separated original Persian PDFs, which contain the original figures and handwritten calculations.
+- Each project includes an English PDF report with the original figures, simulation screenshots and handwritten calculations, its English Markdown text, and the separated original Persian PDF.
 
 Third-party sensor model files retain their original names and vendor information. No redistribution license was included in the recovered model packages. Consult the respective providers for the licensing terms before further redistribution.

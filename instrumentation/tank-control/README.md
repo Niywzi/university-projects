@@ -2,7 +2,7 @@
 
 Convert a simulated level signal to a percentage and control a motor and status indicators.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

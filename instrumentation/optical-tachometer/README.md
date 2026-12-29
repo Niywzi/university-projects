@@ -2,7 +2,7 @@
 
 Count pulses from a slotted disk and signal when the speed exceeds 500 rpm.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

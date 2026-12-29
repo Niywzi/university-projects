@@ -2,7 +2,7 @@
 
 Generate a triangular waveform with a four-bit ladder and compare it with an eight-bit MATLAB model.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

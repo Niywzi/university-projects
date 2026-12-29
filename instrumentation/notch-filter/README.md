@@ -2,7 +2,7 @@
 
 Derive the transfer function of an LC notch and examine how component tolerances affect tuning.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

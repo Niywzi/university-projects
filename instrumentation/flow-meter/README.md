@@ -2,7 +2,7 @@
 
 Convert a pulse train into flow rate and test the result at three input frequencies.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

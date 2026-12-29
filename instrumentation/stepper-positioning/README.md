@@ -2,7 +2,7 @@
 
 Compare manual stepping and timed positioning for a solar tracker with a return-to-zero function.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

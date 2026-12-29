@@ -2,7 +2,7 @@
 
 Map a potentiometer to TIM3 PWM and reverse an L298 motor drive with a button.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

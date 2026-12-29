@@ -2,15 +2,15 @@
 
 Niaz Malek-Barmi · University of Tehran
 
-These 34 projects cover sensor calibration, analog electronics, embedded control and motion measurement. Each project links to an English translation draft and its original Persian pages with figures. Project notes identify remaining dependencies and differences between the design and the available firmware. See [setup and reproduction status](SETUP.md) for the recovered source files, model libraries and outstanding firmware checks.
+These 34 projects cover sensor calibration, analog electronics, embedded control and motion measurement. Each project includes a standalone English PDF report with the original figures and calculations, the corresponding Persian PDF, and the English text in Markdown. Project notes identify remaining dependencies and differences between the design and the available firmware. See [setup and reproduction status](SETUP.md) for the recovered source files, model libraries and outstanding firmware checks.
 
 ## Selected projects
 
 | Project | What to look for | Report |
 | --- | --- | --- |
-| [Digital weighing scale](weighing-scale/) | How bridge amplification, tare and filter cutoff affect a 2 kg scale | [English](weighing-scale/report-en.md) |
-| [Stepper motor positioning](stepper-positioning/) | Manual and timed positioning over 100 steps with a return to zero | [English](stepper-positioning/report-en.md) |
-| [Quadrature encoder](quadrature-encoder/) | How the firmware counts 976 edges per revolution and why direction matters | [English](quadrature-encoder/report-en.md) |
+| [Digital weighing scale](weighing-scale/) | How bridge amplification, tare and filter cutoff affect a 2 kg scale | [English](weighing-scale/report-en.pdf) |
+| [Stepper motor positioning](stepper-positioning/) | Manual and timed positioning over 100 steps with a return to zero | [English](stepper-positioning/report-en.pdf) |
+| [Quadrature encoder](quadrature-encoder/) | How the firmware counts 976 edges per revolution and why direction matters | [English](quadrature-encoder/report-en.pdf) |
 
 ## Motor drives and motion sensing
 

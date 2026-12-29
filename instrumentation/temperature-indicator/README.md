@@ -2,7 +2,7 @@
 
 Drive two LEDs from an NTC divider and compare three switching thresholds with a potentiometer.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

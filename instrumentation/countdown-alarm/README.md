@@ -2,7 +2,7 @@
 
 Use half-second timer interrupts to coordinate a 15-second countdown, LED, buzzer and LCD.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

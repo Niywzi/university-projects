@@ -2,7 +2,7 @@
 
 Measure resistance with a four-wire connection and investigate a temperature discrepancy between two models.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

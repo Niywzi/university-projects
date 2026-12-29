@@ -2,7 +2,7 @@
 
 Distinguish a Pt100, an NTC thermistor and a thermocouple by fitting three characteristic curves.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

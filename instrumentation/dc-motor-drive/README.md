@@ -2,7 +2,7 @@
 
 Adjust PWM duty cycle and reverse an L293D motor drive using three buttons and an LCD.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 

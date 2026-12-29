@@ -2,9 +2,9 @@
 
 Niaz Malek-Barmi · University of Tehran · Instrumentation
 
-[Persian report and figures](report-fa.pdf) · [Project overview](README.md)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [Project overview](README.md)
 
-> English translation draft. The Persian extract covers pages 42–49 of the original report. See the extract for figures, handwritten equations and simulation screenshots.
+> English report text. The companion English PDF includes the original figures and calculation images from pages 42–49 of the original Persian report.
 
 ## Pressure measurement circuit
 

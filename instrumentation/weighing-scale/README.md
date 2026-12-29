@@ -2,7 +2,7 @@
 
 Calibrate a 2 kg bridge scale, implement tare and compare filter settings under sudden loading.
 
-[English translation draft](report-en.md) · [Persian report](report-fa.pdf)
+[English report (PDF)](report-en.pdf) · [Persian report (PDF)](report-fa.pdf) · [English text](report-en.md)
 
 ## Results and setup
 
