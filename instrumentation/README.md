@@ -2,7 +2,7 @@
 
 Niaz Malek-Barmi · University of Tehran
 
-These 34 projects cover sensor calibration, analog electronics, embedded control and motion measurement. Each project links to an English translation draft and its original Persian pages with figures. Project notes identify missing dependencies and differences between the design and the available firmware.
+These 34 projects cover sensor calibration, analog electronics, embedded control and motion measurement. Each project links to an English translation draft and its original Persian pages with figures. Project notes identify remaining dependencies and differences between the design and the available firmware. See [setup and reproduction status](SETUP.md) for the recovered source files, model libraries and outstanding firmware checks.
 
 ## Selected projects
 

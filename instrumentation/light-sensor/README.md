@@ -12,7 +12,7 @@ Use the CubeMX configuration to inspect the pin assignments and timers. The repo
 
 The C file is the application source. Generate the matching HAL project from the CubeMX configuration and review generated headers and interrupt handlers before building in STM32CubeIDE.
 
-In Proteus, set the microcontroller Program File to the included firmware.hex. Replace any previous absolute paths. For external sensor models, select the corresponding model HEX files separately.
+In Proteus, set the microcontroller Program File to the included firmware.hex. Replace any previous absolute paths. The saved circuit references Proteus’s generic LDR model. The extra Electronics Tree LDR model from the course archive is included as an optional dependency for experimentation. See the [model files and setup](sensor-models/README.md).
 
 ## Files
 
@@ -20,5 +20,6 @@ In Proteus, set the microcontroller Program File to the included firmware.hex. R
 - [controller.ioc](controller.ioc)
 - [firmware.hex](firmware.hex)
 - [light-sensor.pdsprj](light-sensor.pdsprj)
+- [Optional LDR model files](sensor-models/README.md)
 
 [All instrumentation projects](../README.md)

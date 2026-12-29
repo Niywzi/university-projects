@@ -6,7 +6,7 @@ Use external interrupts to override a seven-segment floor sequence.
 
 ## Results and setup
 
-Start with PA0 and test interrupts on PA1 and PA2. They should lock the display at 1 and 9 respectively.
+The report specifies testing interrupts on PA1 and PA2, which should lock the display at 1 and 9 respectively. The archived elevator image is also present in the motor-control submission. It is retained here under its original project association. The behavior of that binary has yet to be confirmed in Proteus.
 
 Use the CubeMX configuration to inspect the pin assignments and timers. The report describes a simulation. Verify the supply, ADC limits and wiring before using physical hardware.
 

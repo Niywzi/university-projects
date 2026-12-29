@@ -12,7 +12,7 @@ Use the CubeMX configuration to inspect the pin assignments and timers. The repo
 
 The C file is the application source. Generate the matching HAL project from the CubeMX configuration and review generated headers and interrupt handlers before building in STM32CubeIDE.
 
-In Proteus, set the microcontroller Program File to the included firmware.hex. Replace any previous absolute paths. For external sensor models, select the corresponding model HEX files separately.
+In Proteus, set the microcontroller Program File to the included firmware.hex. Replace any previous absolute paths. For each external sensor model, set Program File to the included `InfraredSensorsTEP.HEX` or `UltraSonicSensor.HEX` as appropriate. The companion library packages have been recovered. See the [model files and setup](sensor-models/README.md).
 
 ## Files
 
@@ -23,5 +23,6 @@ In Proteus, set the microcontroller Program File to the included firmware.hex. R
 - [InfraredSensorsTEP.HEX](InfraredSensorsTEP.HEX)
 - [UltraSonicSensor.HEX](UltraSonicSensor.HEX)
 - [proximity-sensing.dsn](proximity-sensing.dsn)
+- [Third-party sensor model files](sensor-models/README.md)
 
 [All instrumentation projects](../README.md)

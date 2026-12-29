@@ -8,7 +8,7 @@ Distinguish a Pt100, an NTC thermistor and a thermocouple by fitting three chara
 
 The MATLAB script imports dataset1.xlsx, dataset2.xlsx and dataset3.xlsx. Curve fitting was done interactively in cftool.
 
-The Excel workbooks reproduce the two measurement columns from the supplied sheets. Formatting and workbook metadata are omitted.
+The three original Excel workbooks are included unchanged. Their 71, 58, and 21 measurement rows respectively were verified against the earlier extracted data.
 
 ## Files
 

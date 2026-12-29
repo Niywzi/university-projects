@@ -6,7 +6,7 @@ Count pulses from a slotted disk and signal when the speed exceeds 500 rpm.
 
 ## Results and setup
 
-The code counts pulses on PA2 over one second. A 24-slot disk gives 500 rpm at 200 Hz. The warning activates above 500 rpm.
+The code counts pulses on PA2 over one second. A 24-slot disk gives 500 rpm at 200 Hz. The warning activates above 500 rpm. The original source archive contains the optical pulse-counting firmware. A later archive labeled the ultrasonic proximity program as the tachometer; the original matching firmware is retained here.
 
 Use the CubeMX configuration to inspect the pin assignments and timers. The report describes a simulation. Verify the supply, ADC limits and wiring before using physical hardware.
 
